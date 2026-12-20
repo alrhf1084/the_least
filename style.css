@@ -1,0 +1,74 @@
+* {
+    padding: 0;
+    margin: 0;
+    word-break: keep-all;
+    font-family: sans-serif;
+}
+
+@media screen and (min-width: 800px) and (max-width: 1920px) {
+
+    .PC {
+        display: block;
+    }
+
+    .mini {
+        display : none;
+    }
+
+    p:nth-child(1) {
+        display: flex;
+        font-family: serif;
+        font-size: 90px;
+        letter-spacing: 2;
+        font-weight: 300;
+        filter: blur(2px);
+        position: fixed;
+        left: 31%;
+        top: 9vw;
+        z-index: 2;
+        color: rgba(0, 0, 0, 0.402);
+    }
+
+    p:nth-child(2) {
+        display: flex;
+        font-family: serif;
+        font-size: 90px;
+        letter-spacing: 2;
+        font-weight: 300;
+        filter: blur(1.6px);
+        position: fixed;
+        bottom: 9vw;
+        left: 50%;
+        transform: translateX(-50%);
+        z-index: 2;
+        color: rgba(0, 0, 0, 0.56);
+
+    }
+
+    img {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+    
+}
+
+@media screen and (max-width: 800px) {
+
+    .PC {
+        display: none;
+    }
+
+    .mini {
+        display : block;
+    }
+
+    img {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+    }
+    
+}
